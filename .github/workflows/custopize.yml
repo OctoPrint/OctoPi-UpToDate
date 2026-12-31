@@ -252,7 +252,7 @@ jobs:
           devices: "pi5-32bit,pi4-32bit,pi3-32bit,pi2-32bit,pi1-32bit"
 
       - name: "🔖 Create release & attach assets"
-        uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3.0.4
+        uses: softprops/action-gh-release@b8fc24e13ab96efed5a0dd7ec0e96411a26065e3 # v3.1.0
         with:
           name: "${{ env.RELEASE_NAME }}"
           tag_name: "${{ env.RELEASE_TAG }}"
